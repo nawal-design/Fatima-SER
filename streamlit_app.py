@@ -312,8 +312,8 @@ if model is None or scalers is None:
 st.markdown('<div style="font-family:sans-serif;font-size:0.78rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#63b3ed;margin-bottom:10px;">&#128193; Upload Audio File</div>', unsafe_allow_html=True)
 uploaded = st.file_uploader(
     "Drop your file here",
-    type=["wav", "mp3", "ogg", "flac", "m4a"],
-    help="Supported: WAV, MP3, OGG, FLAC, M4A — ideal length 2–5 seconds",
+    type=["wav", "mp3", "mp4", "ogg", "flac", "m4a"],
+    help="Supported: WAV, MP3, OGG, FLAC, MP4/M4A — ideal length 2–5 seconds",
     label_visibility="collapsed",
 )
 
